@@ -1,0 +1,15 @@
+<!-- <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.6673 3.5H2.33398L11.6673 14.5367V22.1667L16.334 24.5V14.5367L25.6673 3.5Z" stroke="#19352D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg> -->
+
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cap Top (Same Width) -->
+  <path d="M4 10L14 4L24 10L14 16L4 10Z" stroke="#19352D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Narrower Cap Base -->
+  <path d="M8 12V17C8 18 9 19 11 19H16C19.2 19 20.5 18 20.5 17V12" stroke="#19352D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Tassel at Left End -->
+  <path d="M4 10V14" stroke="#19352D" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="4" cy="15.5" r="1.5" fill="#19352D"/>
+</svg>

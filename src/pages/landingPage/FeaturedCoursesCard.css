@@ -1,0 +1,180 @@
+/* Unique class names to avoid clashes */
+.course-card {
+  box-shadow: 0 30px 30px -25px rgba(50, 50, 93, 0.15);
+  /* padding: 20px; */
+  background-color: #f9fafc;
+  color: #4a5568;
+  max-width: 100%;
+  height: auto; /* Adjust height dynamically */
+  min-height: 300px; /* Ensure card maintains at least 480px height */
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px; /* Slightly rounded corners */
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+}
+
+.course-card:before,
+.course-card:after {
+  content: '';
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  z-index: -1;
+  border-radius: 10px;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.course-card:before {
+  transform: rotateY(30deg);
+}
+
+.course-card:after {
+  transform: rotateY(-30deg);
+}
+
+.course-card:hover {
+  transform: translateY(-10px); /* Slight hover effect */
+}
+
+/* Pricing label on card */
+.course-card .pricing {
+  position: absolute;
+  top: -37px;
+  right: -15px;
+  background-color: #e53e3e;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0px 8px 20px rgba(229, 62, 62, 0.4);
+}
+
+.course-card .pricing p {
+  margin: 30px 10px 0px 0px;
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+/* Title style */
+.course-card .course-title {
+  margin-top: 10px;
+  margin-left: 10px;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #2d3748;
+  transition: color 0.3s ease;
+}
+
+.course-card:hover .course-title {
+  color: #3182ce; /* Hover color change */
+}
+
+/* Description style */
+.course-card .course-description {
+  margin-top: 0.75rem;
+  color: #718096;
+  transition: color 0.3s ease;
+  display: inline;
+}
+
+.course-card:hover .course-description {
+  color: #4a5568;
+}
+
+.course-features{
+  display: flex; /* Makes the list items (`li`) appear side by side */
+  gap: 1.5rem; /* Adjust the spacing between list items */
+  align-items: center; /* Align items vertically in the center */
+  list-style: none; /* Remove default bullet points */
+  padding: 0; /* Remove padding from the list */
+  margin: 20; /* Remove margin */
+}
+
+.course-features li {
+  display: flex; /* Allows the content within the `li` to align horizontally */
+  align-items: center; /* Vertically center the icon and text */
+  gap: 0.5rem; /* Spacing between the icon and text */
+}
+
+.course-features .icon {
+  display: inline-flex; /* Ensures the icon aligns properly with text */
+  width: 24px; /* Optional: Adjust width of the icon */
+  height: 24px; /* Optional: Adjust height of the icon */
+}
+
+
+.course-card .course-features li {
+  margin-top: 0.75rem;
+}
+
+/* Footer (author and price) */
+.course-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  margin-left: 10px;
+}
+
+.course-footer .course-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.course-footer .course-author img {
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover .course-footer .course-author img {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Price styling */
+.course-footer .price {
+  font-weight: 600;
+  color: #2b6cb0;
+}
+
+/* Image inside the card */
+img.course-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border-radius: 10px; */
+}
+
+/* New badge on the card */
+.new-badge-container {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #e53e3e;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: none; /* Hide by default */
+}
+
+.course-card.new .new-badge-container {
+  display: block; /* Show when 'new' class is applied */
+}
+
+/* Hover effect for new badge */
+.course-card:hover .new-badge-container {
+  background-color: red;
+  transform: scale(1.1);
+}

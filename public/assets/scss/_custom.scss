@@ -1,0 +1,120 @@
+@media (max-width: 568px) { 
+  .hero-banner-two .shape_02 {
+    top: 42%;
+  }
+}
+
+.slick-slide {
+  & > div {
+    margin: 0 15px;
+  }
+}
+.partner-slider-one{
+  & .slick-slide{
+    margin: 0;
+  }
+}
+
+.portfolio-two .slider-wrapper .slick-slider {
+  .slick-slide {
+    & > div {
+      margin: 0 0px;
+    }
+  }
+  .slick-track{
+    display: flex;
+  }
+}
+
+.feedback-section-six{
+  & .feedback-slider-five{
+    overflow: hidden;
+  }
+}
+
+.pagination-one {
+  & ul{
+    & li.disabled{
+      display: none;
+    }
+  }
+}
+
+.hero-banner-one{
+  & .hero-slider-one{
+    & .slick-slide {
+      & > div {
+        height: 100%;
+      }
+    }
+  }
+}
+
+// Hero text lines container
+.hero-text-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: flex-start;
+}
+
+// Responsive hero text background for individual lines
+.hero-text-bg {
+  background: #ffffff;
+  padding: 15px 25px 20px 25px;
+  display: inline-block;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  color: #1a1a1a;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  
+  // First line - rounded top corners only
+  &:first-child {
+    border-radius: 15px 15px 0 0;
+  }
+  
+  // Last line - rounded bottom corners only
+  &:last-child {
+    border-radius: 0 0 15px 15px;
+  }
+  
+  // Single line - all rounded corners
+  &:only-child {
+    border-radius: 15px;
+  }
+  
+  // Responsive adjustments
+  @media (max-width: 768px) {
+    padding: 12px 20px 18px 20px;
+    
+    &:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+    
+    &:last-child {
+      border-radius: 0 0 12px 12px;
+    }
+    
+    &:only-child {
+      border-radius: 12px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    padding: 10px 15px 15px 15px;
+    
+    &:first-child {
+      border-radius: 10px 10px 0 0;
+    }
+    
+    &:last-child {
+      border-radius: 0 0 10px 10px;
+    }
+    
+    &:only-child {
+      border-radius: 10px;
+    }
+  }
+}
