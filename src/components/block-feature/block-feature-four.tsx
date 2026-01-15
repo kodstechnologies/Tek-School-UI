@@ -30,7 +30,9 @@ const BlockFeatureFour = () => {
         <div className="row align-items-center">
           <div className="col-xl-8 col-lg-9 m-auto wow fadeInUp">
             <div className="title-one text-center mb-50 lg-mb-20">
-              <h2>Be the next Tek School.</h2>
+              {/* <h2>Be the next Tek School.</h2> */}
+              <h2>Give Wings to Your Career</h2>
+
             </div>
           </div>
         </div>

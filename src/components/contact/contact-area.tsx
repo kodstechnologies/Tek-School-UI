@@ -40,9 +40,9 @@ const ContactArea = () => {
                   <AddressBlock
                     icon="/assets/images/icon/icon_91.svg"
                     title="Course Enquiry"
-                    subtitle='Give us call at <br/><a href="tel:8884088088" className="call text-lg fw-500">8884088088</a>
+                    subtitle='Give us call at <br/><a href="tel:8080187187" className="call text-lg fw-500">8080187187</a>
                     <br/>
-                    <a href="mailto:itekschool@gmail.com" className="call text-lg fw-500">itekschool@gmail.com</a>'
+                    <a href="mailto:info@tek.school.com" className="call text-lg fw-500">info@tek.school.com</a>'
                   />
                 </div>
                 <div className="col-md-4">
@@ -51,7 +51,7 @@ const ContactArea = () => {
                     title="Campus Enquiry"
                     subtitle='Give us call at <br/><a href="tel:9141059011" className="call text-lg fw-500">8080187187</a>
                     <br/>
-                    <a href="mailto:campus@tech.school" className="call text-lg fw-500">campus@tech.school</a>'
+                    <a href="mailto:info@tek.school.com" className="call text-lg fw-500">info@tek.school.com</a>'
                   />
                 </div>
               </div>

@@ -31,7 +31,7 @@ const TextFeatureFive = ({ programType = 'ai' }: { programType?: string }) => {
       };
     } else {
       return {
-        title: "AI & DS Tek",
+        title: "AI & DS ",
         subtitle: "All about our AI & Data Science program.",
         mainTitle: "Master AI & Data Science",
         description: "Master artificial intelligence and data science with our comprehensive program. Learn machine learning, deep learning, and advanced analytics to build intelligent solutions.",

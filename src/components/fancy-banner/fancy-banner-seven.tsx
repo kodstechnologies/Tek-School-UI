@@ -2,8 +2,8 @@ const FancyBannerSeven = ({ programType = 'web' }: { programType?: string }) => 
   const getProgramContent = () => {
     if (programType === 'cloud') {
       return {
-        title: "Cloud Tek DevOps",
-        subtitle: "All about our Cloud Tek DevOps program.",
+        title: "Tek-DevOps",
+        subtitle: "All about our  Tek-DevOps program.",
         description: "Cloud Tek DevOps is Tek School's comprehensive Cloud Computing and DevOps program designed to equip students with the skills needed to build, deploy, and manage scalable cloud infrastructure and applications.",
         technologies: {
           left: [
@@ -23,8 +23,8 @@ const FancyBannerSeven = ({ programType = 'web' }: { programType?: string }) => 
       };
     } else if (programType === 'ai') {
       return {
-        title: "AI & ML Tek",
-        subtitle: "All about our AI & ML Tek program.",
+        title: "AI & ML",
+        subtitle: "All about our AI & ML  program.",
         description: "AI & ML Tek is Tek School's comprehensive Artificial Intelligence and Machine Learning program designed to equip students with the skills needed to build intelligent solutions and data-driven applications.",
         technologies: {
           left: [
